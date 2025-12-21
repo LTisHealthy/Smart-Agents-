@@ -49,7 +49,7 @@ pip install -r requirements.txt
 Create a file named `.env` in (use gitignore to hide) the root directory and add your credentials:
 
 ```env
-AZURE_OPENAI_ENDPOINT="[https://industryx-internships-resource.cognitiveservices.azure.com/](https://industryx-internships-resource.cognitiveservices.azure.com/)"
+AZURE_OPENAI_ENDPOINT="secret_point"
 AZURE_OPENAI_KEY="your_secret_key_here"
 
 ```
